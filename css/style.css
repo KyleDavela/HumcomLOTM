@@ -1,0 +1,125 @@
+body {
+  background-color: #23232b;
+  color: #eee;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+    padding: 1em 2em;
+    background: #232340;
+    border-bottom: 2px solid #444;
+    background-image: -webkit-image-set(url('../img/Site-community-image.webp') 1x, url('../img/OIF.webp') 2x);
+    background-size: cover;     /* Or use 'contain' based on your need */
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+  color: #e3b144;
+}
+.about img {
+ max-width: 70%;    /* Image width adjusts to the container width */
+  height: auto;       /* Height adjusts to maintain aspect ratio */
+  display: block;     /* Removes extra space below the image */
+  border-radius: 8px;
+  border: 2px solid #444;
+  margin-top: 1em;
+}
+nav ul {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  list-style: none;
+  padding: 0;
+  margin: 1em 0 0 0;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+nav li {
+  padding: 0.3em 0.7em;
+  background: #444;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+nav img {
+  max-height: 1000px;
+  display: block;
+  margin: auto;
+}
+nav img:hover {
+    transform: scaleX(-1);
+    transition: transform 0.5s ease;
+}
+.warning {
+  color: #f16565;
+  font-weight: bold;
+}
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  padding: 2em;
+}
+
+main .about {
+  flex: 1 1 1%;
+  background: #2d2d3a;
+  margin-bottom: 2em;
+  padding: 1em 1.5em;
+  border-radius: 7px;
+  box-shadow: 0 2px 12px #0003;
+}
+#anime {
+  max-width: 50%;
+  display: block;
+  margin: auto;
+}
+#manhua {
+  max-width: 50%;
+  display: block;
+  margin: auto;
+}
+#tarot {
+  max-width: 50%;
+  display: block;
+  margin: left;
+}
+#aurora {
+    max-width: 100%;
+    display: block;
+    margin: auto;
+}
+section {
+  flex: 1 1 320px;
+  background: #2d2d3a;
+  margin-bottom: 2em;
+  padding: 1em 1.5em;
+  border-radius: 7px;
+  box-shadow: 0 2px 12px #0003;
+}
+.series ul {
+  list-style: circle;
+  padding-left: 1.7em;
+}
+
+footer {
+  text-align: center;
+  background: #232340;
+  color: #ccc;
+  padding: 1em 0 2em 0;
+  border-top: 2px solid #444;
+}
+
+@media (max-width: 800px) {
+  main {
+    flex-direction: column;
+  }
+}
